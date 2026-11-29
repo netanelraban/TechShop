@@ -1,0 +1,106 @@
+header {
+    position: fixed;
+    color: white;
+    background-color: rgb(100, 149, 237);
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(100, 149, 237, 1)), url(assets/headerbackground.jpeg);
+    background-position: center;
+    background-size: cover;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 3px 20px black;
+}
+
+header h1 {
+    padding-top: 10px;
+    margin: 0;
+}
+
+header hr {
+    width: 50%;
+}
+
+header .myNavigationBar {
+    display: grid;
+    grid-template-columns: 33% auto 33%;
+    background-color: rgb(95, 140, 225);
+}
+
+header .myNavigationBar a {
+    color: white;
+    border-right: solid 1px rgb(108, 160, 255);
+    border-left: solid 1px rgb(108, 160, 255);
+    text-decoration: none;
+}
+
+header .myNavigationBar a:hover {
+    background-color: rgb(82, 122, 196);
+}
+
+header .myNavigationBar a:active {
+    background-color: rgb(75, 112, 181);
+}
+        
+        
+header .myNavigationBar .navBtnContent {
+    overflow: hidden;
+    justify-content: center;
+    display: flex;
+    gap: 5px;
+    padding: 5px 10px 5px 10px;
+
+}
+
+header .myNavigationBar .navBtnContent h3 {
+    margin: 0;
+    white-space: nowrap;
+}
+
+footer {
+    background-color: rgb(189, 189, 189);
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    border-top: rgb(93, 93, 93) solid 1px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+footer .copyRights {
+    margin: 5px;
+    font-size: 75%;
+}
+
+footer .contactInfo {
+    margin: 5px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    header hr {
+        width: 80%; 
+    }
+
+    .myNavigationBar {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .navBtnContent h3 {
+        font-size: 0.8rem; 
+        margin: 5px;
+    }
+    
+    .navBtnContent img {
+        width: 13px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 5px 0;
+    }
+}
